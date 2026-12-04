@@ -1,0 +1,7 @@
+#search,#filter{width:100%;padding:.65rem .8rem;background:var(--cream);border:1px solid var(--line);border-radius:7px;margin-bottom:1.3rem}
+#songs{list-style:none;padding:0}#songs li{padding:.9rem .15rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem;border-bottom:1px solid var(--line)}
+.songTitle{color:var(--navy);font-size:1rem;font-weight:650;line-height:1.5;overflow-wrap:anywhere}
+.songMeta{font-size:.78rem;color:var(--muted);margin-top:.25rem}.controls{display:flex;gap:.35rem;flex-shrink:0}
+#player-links{display:flex;gap:.5rem;flex-wrap:wrap}#screen video,#screen audio{width:100%}#player-status{min-height:1.5em}#songs .unpublished{font-size:.8rem;color:var(--muted)}
+@media(max-width:540px){#songs li{align-items:flex-start;flex-direction:column}.controls{align-self:flex-start}}
+.feed-links{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}

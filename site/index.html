@@ -1,4 +1,16 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brclio · 精选儿歌单曲</title>
-<style>body{max-width:48rem;margin:12vh auto;padding:1.5rem;background:#faf6eb;color:#183c68;font:1.1rem/1.7 system-ui}h1{font-family:Georgia,"Songti SC",serif}a{color:#183c68;text-underline-offset:.2em}</style>
-<header>Brclio ／ 媒体资料库</header><main><h1>精选儿歌单曲</h1><p>原版音频和视频正在归档。你可以先在现有资料库中播放。</p><a href="https://brclio-sss-catalog-git.pages.dev/">打开现有播放目录</a></main></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>精选儿歌单曲 · Brclio</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/singles/style.css"><link rel="stylesheet" href="/singles/player.css">
+</head>
+<body>
+<header class="app-header"><div class="brand"><span class="record" aria-hidden="true"></span>Brclio <span class="crumb">／ 媒体资料库</span></div><a class="home" id="archive" href="https://brclio-sss-catalog-git.pages.dev/">完整资料库 ↗</a></header>
+<main class="app-content"><section class="heading"><h1>精选儿歌单曲</h1><p id="summary" role="status">正在读取曲目…</p><nav class="feed-links" aria-label="JSON 清单"><a class="pill" href="/singles/tracks.json">单曲总表 JSON</a><a class="pill" href="/singles-audio.json">音频 JSON</a><a class="pill" href="/singles-video.json">视频 JSON</a></nav></section>
+<div class="workspace"><aside aria-label="曲目筛选"><label class="filter-label" for="search">查找曲目</label><input id="search" type="search" placeholder="输入曲名或作品 ID"><label class="filter-label" for="filter">部署状态</label><select id="filter"><option value="">全部单曲</option><option value="ready">本站可播放</option><option value="pending">待其他平台部署</option></select></aside>
+<section class="library" aria-labelledby="list-title"><div class="list-head"><h2 id="list-title">曲目</h2><span id="count" aria-live="polite"></span></div><ul id="songs"></ul><div id="pagination"><button type="button" class="pill" id="prev">上一页</button><span id="page"></span><button type="button" class="pill" id="next">下一页</button></div></section>
+</div></main>
+<dialog id="player" aria-labelledby="pt"><div class="player-head"><span id="kind"></span><button type="button" id="close-player">关闭</button></div><h2 id="pt"></h2><div id="screen"></div><p id="player-status" aria-live="polite"></p><div id="player-links"></div></dialog>
+<footer>界面设计 <a href="https://github.com/Brclio/brclio-design-system">Brclio</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></footer>
+<script defer src="/singles/player.js"></script></body></html>

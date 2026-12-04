@@ -2,6 +2,674 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "",
-  "outputDirectory": "site"
+  "buildCommand": "python3 build.py",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-001-git.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "1.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-001-git.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "1.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-013.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "13.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-013.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "13.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-014-3eg.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "14.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-014-3eg.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "14.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-015-7xv.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "15.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-015-7xv.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "15.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-016.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "16.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-016.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "16.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-002-git.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "2.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-002-git.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "2.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-003-git.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "3.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-003-git.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "3.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-004-d4u.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "4.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-004-d4u.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "4.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "destination": "https://brclio-sss-005-bmj.pages.dev/a/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "5.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "destination": "https://brclio-sss-005-bmj.pages.dev/v/:path*",
+      "statusCode": 302,
+      "has": [
+        {
+          "type": "host",
+          "value": "5.media.bornforthis.cn"
+        }
+      ]
+    },
+    {
+      "source": "/audio/:path*",
+      "destination": "https://brclio-sss-catalog-git.pages.dev/audio/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/songs-audio/:path*",
+      "destination": "https://brclio-sss-catalog-git.pages.dev/songs-audio/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/songs-video/:path*",
+      "destination": "https://brclio-sss-catalog-git.pages.dev/songs-video/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/audio.json",
+      "destination": "https://brclio-sss-catalog-git.pages.dev/audio.json",
+      "statusCode": 302
+    },
+    {
+      "source": "/index.json",
+      "destination": "https://brclio-sss-catalog-git.pages.dev/index.json",
+      "statusCode": 302
+    },
+    {
+      "source": "/songs-audio.json",
+      "destination": "https://brclio-sss-catalog-git.pages.dev/songs-audio.json",
+      "statusCode": 302
+    },
+    {
+      "source": "/songs-video.json",
+      "destination": "https://brclio-sss-catalog-git.pages.dev/songs-video.json",
+      "statusCode": 302
+    },
+    {
+      "source": "/s001/:path*",
+      "destination": "https://brclio-sss-001-git.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s002/:path*",
+      "destination": "https://brclio-sss-002-git.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s003/:path*",
+      "destination": "https://brclio-sss-003-git.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s004/:path*",
+      "destination": "https://brclio-sss-004-d4u.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s005/:path*",
+      "destination": "https://brclio-sss-005-bmj.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s006/:path*",
+      "destination": "https://brclio-sss-006-82e.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s007/:path*",
+      "destination": "https://brclio-sss-007-b6n.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s008/:path*",
+      "destination": "https://brclio-sss-008-aaz.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s009/:path*",
+      "destination": "https://brclio-sss-009-7yn.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s010/:path*",
+      "destination": "https://brclio-sss-010-dtn.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s011/:path*",
+      "destination": "https://brclio-sss-011-2nl.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s012/:path*",
+      "destination": "https://brclio-sss-012.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s013/:path*",
+      "destination": "https://brclio-sss-013.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s014/:path*",
+      "destination": "https://brclio-sss-014-3eg.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s015/:path*",
+      "destination": "https://brclio-sss-015-7xv.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s016/:path*",
+      "destination": "https://brclio-sss-016.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s017/:path*",
+      "destination": "https://brclio-sss-017.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s018/:path*",
+      "destination": "https://brclio-sss-018.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s019/:path*",
+      "destination": "https://brclio-sss-019.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s020/:path*",
+      "destination": "https://brclio-sss-020.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s021/:path*",
+      "destination": "https://brclio-sss-021.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s022/:path*",
+      "destination": "https://brclio-sss-022.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s023/:path*",
+      "destination": "https://brclio-sss-023.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s024/:path*",
+      "destination": "https://brclio-sss-024.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s025/:path*",
+      "destination": "https://brclio-sss-025.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s026/:path*",
+      "destination": "https://brclio-sss-026.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s027/:path*",
+      "destination": "https://brclio-sss-027.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s028/:path*",
+      "destination": "https://brclio-sss-028.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s029/:path*",
+      "destination": "https://brclio-sss-029.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s030/:path*",
+      "destination": "https://brclio-sss-030.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s031/:path*",
+      "destination": "https://brclio-sss-031.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s032/:path*",
+      "destination": "https://brclio-sss-032.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s033/:path*",
+      "destination": "https://brclio-sss-033.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s034/:path*",
+      "destination": "https://brclio-sss-034.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s035/:path*",
+      "destination": "https://brclio-sss-035.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s036/:path*",
+      "destination": "https://brclio-sss-036.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s037/:path*",
+      "destination": "https://brclio-sss-037.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s038/:path*",
+      "destination": "https://brclio-sss-038.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s039/:path*",
+      "destination": "https://brclio-sss-039.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s040/:path*",
+      "destination": "https://brclio-sss-040.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s041/:path*",
+      "destination": "https://brclio-sss-041.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s042/:path*",
+      "destination": "https://brclio-sss-042.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s043/:path*",
+      "destination": "https://brclio-sss-043.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s044/:path*",
+      "destination": "https://brclio-sss-044.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s045/:path*",
+      "destination": "https://brclio-sss-045.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s046/:path*",
+      "destination": "https://brclio-sss-046.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s047/:path*",
+      "destination": "https://brclio-sss-047.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s048/:path*",
+      "destination": "https://brclio-sss-048.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s049/:path*",
+      "destination": "https://brclio-sss-049.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s050/:path*",
+      "destination": "https://brclio-sss-050.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s051/:path*",
+      "destination": "https://brclio-sss-051.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s052/:path*",
+      "destination": "https://brclio-sss-052.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s053/:path*",
+      "destination": "https://brclio-sss-053.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s054/:path*",
+      "destination": "https://brclio-sss-054.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s055/:path*",
+      "destination": "https://brclio-sss-055.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s056/:path*",
+      "destination": "https://brclio-sss-056.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s057/:path*",
+      "destination": "https://brclio-sss-057.pages.dev/:path*",
+      "statusCode": 302
+    },
+    {
+      "source": "/s058/:path*",
+      "destination": "https://brclio-sss-058.pages.dev/:path*",
+      "statusCode": 302
+    }
+  ],
+  "headers": [
+    {
+      "source": "/originals/:work/video.mp4",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "video/mp4"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-site"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/originals/:work/audio.m4a",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "audio/mp4"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-site"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/originals/:work/audio.webm",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "audio/webm"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-site"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/a/:path*",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/v/:path*",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/s:repo(\\d{3})/:path*",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/audio.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/index.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/songs-audio.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/songs-video.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/singles-audio.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/singles-video.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/singles/tracks.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
+  ]
 }
